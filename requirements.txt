@@ -1,0 +1,6 @@
+boto3==1.39.17
+# The script succeeds with 5.0
+# moto[all]==5.0.28
+
+# The script fails with 5.1.x
+moto[all]==5.1.0
